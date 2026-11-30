@@ -109,6 +109,13 @@
       <br />
       <small>CRM engine</small>
     </td>
+    <td colspan="1" rowspan="3" align="center">
+    </td>
+    <td colspan="1" align="center">
+      <b><a href="https://github.com/apex-pm/devops">devops</a></b>
+      <br />
+      <small>CI/CD and DevOps resources</small>
+    </td>
   </tr>
 </table>
 
